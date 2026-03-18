@@ -1,0 +1,19 @@
+﻿@model List<Jugador>
+
+<h1 class="mb-4">Nuget Jugadores</h1>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+@foreach (var jugador in Model)
+{
+    <div class="col">
+        <div class="card h-100">
+            <img class="card-img-top" src="@jugador.Imagen" alt="@jugador.Nombre" />
+            <div class="card-body">
+                <h5 class="card-title">@jugador.Nombre</h5>
+                <p class="card-text">@jugador.Posicion</p>
+                <p class="card-text">Edad: @jugador.Edad</p>
+            </div>
+        </div>
+    </div>
+}
+</div>
